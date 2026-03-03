@@ -1,0 +1,74 @@
+/*Tablets e Mobile*/
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px 30px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 24px;
+    }
+
+    .projetos {
+        padding: 80px 20px;
+    }
+
+    .card-projeto {
+        padding: 25px;
+    }
+
+}
+/*Mobile pequeno*/
+
+@media (max-width: 480px) {
+
+    header {
+        padding: 15px 20px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .hero {
+        padding: 20% 5%;
+    }
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .inicio {
+        padding-top: 100px;
+        padding-bottom: 60px;
+    }
+
+    .card-sobre,
+    .card-projeto,
+    .card-contato {
+        padding: 20px;
+    }
+
+    @media (max-width: 480px) {
+
+    .links-contato {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+}
+}
